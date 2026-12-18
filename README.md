@@ -6,7 +6,7 @@ A notebook for medical students. You train a small AI language model yourself, t
 
 No coding is needed. Click the badge above to open the notebook in Google Colab, switch the runtime to a T4 GPU and choose *Run all*. Allow about an hour; the computer needs about five minutes of that.
 
-The course pages that go with the notebook are on MedLearn: MEDLEARN_URL_PLACEHOLDER
+The course pages that go with the notebook are on MedLearn: https://medlearn.imperial.ac.uk/innovation/grow-your-own-clinical-ai/
 
 ## Not real medicine
 
